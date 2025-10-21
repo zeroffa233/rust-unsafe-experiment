@@ -1,0 +1,16 @@
+[package]
+name = "rust_kv_store"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+# 核心：将 crate 编译为 C 动态库
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+# 用于 C 语言类型 (如 c_char)
+libc = "0.2"
+
+[build-dependencies]
+# 用于在构建时自动生成 C 头文件 (.h)
+cbindgen = "0.29"
