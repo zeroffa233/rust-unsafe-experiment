@@ -1,0 +1,3 @@
+rust_kv_store/target/
+.vscode/
+rust_kv_store/Cargo.lock
